@@ -55,8 +55,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://github.com/portfolio-performance/portfolio/releases/download/0.90.0/PortfolioPerformance-0.90.0-linux.gtk.x86_64.tar.gz",
-                    "sha256": "129e22a16124e25c1f92318692ec8cbc9d310d00f59327378801ccb018baf6da",
+                    "url": "https://github.com/portfolio-performance/portfolio/releases/download/0.91.0/PortfolioPerformance-0.91.0-linux.gtk.x86_64.tar.gz",
+                    "sha256": "3b3d76b9f70c629bb4b7128a5bc55525478a4aad71bb786a8887552f03537be3",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/portfolio-performance/portfolio/releases/latest",
@@ -69,8 +69,8 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "url": "https://github.com/portfolio-performance/portfolio/releases/download/0.90.0/PortfolioPerformance-0.90.0-linux.gtk.aarch64.tar.gz",
-                    "sha256": "ab2ed44b490f873912eb615c1ba8f8103e13747220b50645d85d20047b3f94e0",
+                    "url": "https://github.com/portfolio-performance/portfolio/releases/download/0.91.0/PortfolioPerformance-0.91.0-linux.gtk.aarch64.tar.gz",
+                    "sha256": "a7893820bff41b2f7c7f555525a0c09861b56a3b655fec71dc156a05d31785f7",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/portfolio-performance/portfolio/releases/latest",
